@@ -1,0 +1,69 @@
+{
+  "common": {
+    "save": "Kaydet",
+    "cancel": "Vazgeç",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "search": "Ara",
+    "loading": "Yükleniyor...",
+    "retry": "Tekrar Dene",
+    "empty": "Henüz bir şey yok"
+  },
+  "dashboard": {
+    "title": "Pano",
+    "greetingMorning": "Günaydın",
+    "greetingAfternoon": "İyi günler",
+    "greetingEvening": "İyi akşamlar",
+    "summary": {
+      "inventoryValue": "Envanter Değeri",
+      "macroSummary": "Makro Özeti",
+      "totalKcal": "Toplam kcal",
+      "totalProtein": "Protein",
+      "totalCarbs": "Karb.",
+      "totalFat": "Yağ"
+    },
+    "trend": {
+      "title": "7 Günlük Stok Trendi",
+      "subtitle": "Geçen haftanın stok birimi"
+    },
+    "lowStock": {
+      "title": "Kritik Stok",
+      "subtitle": "7 gün içinde son kullanma",
+      "daysLeft": "{{count}} gün kaldı",
+      "dayLeft": "1 gün kaldı",
+      "expired": "Süresi geçti"
+    }
+  },
+  "inventory": {
+    "title": "Envanter",
+    "searchPlaceholder": "Ürün ara...",
+    "filters": {
+      "all": "Tümü",
+      "protein": "Protein",
+      "carbs": "Karbonhidrat",
+      "fat": "Yağ",
+      "lowStock": "Düşük Stok"
+    },
+    "quickEdit": "Hızlı Düzenle",
+    "swipeHint": "Stok için kaydır"
+  },
+  "transactions": {
+    "title": "Geçmiş",
+    "added": "{{qty}}× {{name}} eklendi",
+    "removed": "{{qty}}× {{name}} çıkarıldı",
+    "edited": "{{name}} düzenlendi",
+    "deleted": "{{name}} silindi"
+  },
+  "form": {
+    "addProduct": "Ürün Ekle",
+    "editProduct": "Ürünü Düzenle",
+    "name": "Ürün Adı",
+    "price": "Fiyat",
+    "quantity": "Miktar",
+    "calories": "Kalori (kcal)",
+    "protein": "Protein (g)",
+    "carbs": "Karbonhidrat (g)",
+    "fat": "Yağ (g)",
+    "expiration": "Son Kullanma Tarihi"
+  }
+}

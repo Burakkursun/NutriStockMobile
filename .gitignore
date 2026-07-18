@@ -1,0 +1,30 @@
+# Bagimliliklar (yeniden kurulur — repoya girmez)
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro / debug
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Ortam sirlari
+.env
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db

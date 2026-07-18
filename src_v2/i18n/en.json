@@ -1,0 +1,69 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "empty": "Nothing here yet"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "summary": {
+      "inventoryValue": "Inventory Value",
+      "macroSummary": "Macro Summary",
+      "totalKcal": "Total kcal",
+      "totalProtein": "Protein",
+      "totalCarbs": "Carbs",
+      "totalFat": "Fat"
+    },
+    "trend": {
+      "title": "7-Day Stock Trend",
+      "subtitle": "Units in stock over the past week"
+    },
+    "lowStock": {
+      "title": "Critical Stock",
+      "subtitle": "Items expiring within 7 days",
+      "daysLeft": "{{count}} days left",
+      "dayLeft": "1 day left",
+      "expired": "Expired"
+    }
+  },
+  "inventory": {
+    "title": "Inventory",
+    "searchPlaceholder": "Search products...",
+    "filters": {
+      "all": "All",
+      "protein": "Protein",
+      "carbs": "Carbs",
+      "fat": "Fat",
+      "lowStock": "Low Stock"
+    },
+    "quickEdit": "Quick Edit",
+    "swipeHint": "Swipe to adjust stock"
+  },
+  "transactions": {
+    "title": "History",
+    "added": "Added {{qty}}× {{name}}",
+    "removed": "Removed {{qty}}× {{name}}",
+    "edited": "Edited {{name}}",
+    "deleted": "Deleted {{name}}"
+  },
+  "form": {
+    "addProduct": "Add Product",
+    "editProduct": "Edit Product",
+    "name": "Product Name",
+    "price": "Price",
+    "quantity": "Quantity",
+    "calories": "Calories (kcal)",
+    "protein": "Protein (g)",
+    "carbs": "Carbs (g)",
+    "fat": "Fat (g)",
+    "expiration": "Expiration Date"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "NutriStock",
+    "slug": "nutristock",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0e6e5c"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nutristock.app"
+    },
+    "android": {
+      "package": "com.nutristock.app",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {},
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "NutriStock barkod tarayabilmek için kameraya erişim ister."
+        }
+      ],
+      "expo-font"
+    ],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "extra": {
+      "_comment": "Change apiUrl to your dev LAN IP (e.g. http://192.168.1.8:5175/api/Inventory) or the production VDS host (https://api.nutristock.com.tr/api/Inventory). Phone must reach the backend over network. Restart Expo after editing. eas.projectId is auto-filled after `eas init`.",
+      "apiUrl": "http://192.168.1.7:5175/api/Inventory",
+      "eas": {
+        "projectId": "REPLACE_AFTER_EAS_INIT"
+      }
+    }
+  }
+}
